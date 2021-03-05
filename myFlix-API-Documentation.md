@@ -10,15 +10,14 @@
 | Allow users to remove a movie from their list of favorites | /favorites      | DELETE      |
 | Allow existing users to deregister                         | /users/[Name]   | DELETE      |
 
-| Request Body data format                                                                                                           |
-| -----------------------------------------------------------------------------------------------------------------------------------|
-| None                                                                                                                               |
-| None                                                                                                                               |
-| None                                                                                                                               |
-| None                                                                                                                               |
+| Request Body data format| Response Body data format
+| ----------------------- |
+| None  |
+| None  |
+| None  |
+| None  |
 | A JSON object containing user data formatted like so: `{ name: "Jessica Jones", e-mail: "jessica-jones@domain.com", password: "#"}`|
-|
-|
-|
-|
-|
+| None | Text message indicating that username was successfully updated |
+| A JSON object containing movie data formatted like so: | Text message indicating that movie was successfully added to favorites list |
+| None | Text message indicating that movie was successfully deleted from favorites list |
+| None | Text message indicating that user was successfully deleted |
